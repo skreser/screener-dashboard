@@ -1,0 +1,57 @@
+{
+ "generated_at": "2026-11-27T11:25:23+00:00",
+ "screeners": [
+  {
+   "id": "regime_csp_spy",
+   "title": "SPY - SMA200 regime / CSP",
+   "group": "Equities",
+   "verdict": {
+    "level": "caution",
+    "text": "CSP 30-45 DTE, ~10\u0394: CAUTION - only reduced size or as a put spread"
+   },
+   "data_as_of": "2026-11-25",
+   "provisional": false,
+   "error": null,
+   "generated_at": "2026-11-27T11:25:19+00:00"
+  },
+  {
+   "id": "regime_csp_qqq",
+   "title": "QQQ - SMA200 regime / CSP",
+   "group": "Equities",
+   "verdict": {
+    "level": "caution",
+    "text": "CSP 30-45 DTE, ~10\u0394: CAUTION - only reduced size or as a put spread"
+   },
+   "data_as_of": "2026-11-25",
+   "provisional": false,
+   "error": null,
+   "generated_at": "2026-11-27T11:25:21+00:00"
+  },
+  {
+   "id": "gdx_puts",
+   "title": "GDX - dollar-filtered puts",
+   "group": "Gold",
+   "verdict": {
+    "level": "no",
+    "text": "NO TRADE - DXY new 50-day high 3 bar(s) ago"
+   },
+   "data_as_of": "2026-11-25",
+   "provisional": false,
+   "error": null,
+   "generated_at": "2026-11-27T11:25:23+00:00"
+  },
+  {
+   "id": "gld_puts",
+   "title": "GLD - dollar-filtered puts",
+   "group": "Gold",
+   "verdict": {
+    "level": "no",
+    "text": "NO TRADE - DXY 20-day change +1.8% (limit +1.0%)"
+   },
+   "data_as_of": "2026-11-25",
+   "provisional": false,
+   "error": null,
+   "generated_at": "2026-11-27T11:25:23+00:00"
+  }
+ ]
+}
