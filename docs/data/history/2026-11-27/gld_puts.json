@@ -1,50 +1,50 @@
 {
- "data_as_of": "2026-11-25",
+ "data_as_of": "2026-11-27",
  "provisional": false,
  "verdict": {
   "level": "no",
-  "text": "NO TRADE - DXY 20-day change +1.7% (limit +1.0%)"
+  "text": "NO TRADE - DXY 20-day change +1.9% (limit +1.0%)"
  },
  "metrics": [
   {
    "label": "Dollar check",
-   "value": "SKIP - DXY 20-day change +1.7% (limit +1.0%)",
+   "value": "SKIP - DXY 20-day change +1.9% (limit +1.0%)",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "DXY",
-   "value": 103.8239974975586,
+   "value": 104.01399993896484,
    "fmt": "num2",
    "hint": "as of 2026-11-27"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.0174833062134927,
+   "value": 0.019345345018877858,
    "fmt": "pct1",
    "hint": null
   },
   {
    "label": "Price",
-   "value": 327.45001220703125,
+   "value": 334.3999938964844,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.3395189219133874,
+   "value": 0.35211022328512165,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 296.1298702658959,
+   "value": 301.22891303598027,
    "fmt": "num2",
-   "hint": "9.6% below price"
+   "hint": "9.9% below price"
   },
   {
    "label": "Listed strike",
-   "value": 295.0,
+   "value": 300.0,
    "fmt": "num2",
    "hint": null
   },
@@ -56,16 +56,21 @@
   },
   {
    "label": "Collateral",
-   "value": 29500.0,
+   "value": 30000.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
+  },
+  {
+   "label": "Premium (mid)",
+   "value": 1.815,
+   "fmt": "num2",
+   "hint": "0.60% yield, 8.2% p.a."
   }
  ],
  "charts": [
   {
    "title": "GLD (raw close, 6 months)",
    "x": [
-    "2026-05-29",
     "2026-06-01",
     "2026-06-02",
     "2026-06-03",
@@ -190,13 +195,13 @@
     "2026-11-20",
     "2026-11-23",
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-11-27"
    ],
    "series": [
     {
      "name": "GLD",
      "values": [
-      417.12,
       411.26,
       411.95,
       407.87,
@@ -321,15 +326,16 @@
       322.87,
       333.02,
       325.45,
-      327.45
+      327.45,
+      334.4
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 295",
-     "value": 295.0
+     "label": "strike 300",
+     "value": 300.0
     }
    ]
   },
@@ -592,7 +598,7 @@
       104.32,
       103.81,
       103.67,
-      103.824
+      104.014
      ],
      "dashed": false
     }
@@ -600,7 +606,56 @@
    "refs": []
   }
  ],
- "tables": [],
+ "tables": [
+  {
+   "title": "Selected put",
+   "columns": [
+    {
+     "key": "expiry",
+     "label": "Expiry",
+     "fmt": "text"
+    },
+    {
+     "key": "dte",
+     "label": "DTE",
+     "fmt": "int"
+    },
+    {
+     "key": "strike",
+     "label": "Strike",
+     "fmt": "num2"
+    },
+    {
+     "key": "bid",
+     "label": "Bid",
+     "fmt": "num2"
+    },
+    {
+     "key": "ask",
+     "label": "Ask",
+     "fmt": "num2"
+    },
+    {
+     "key": "iv",
+     "label": "IV",
+     "fmt": "pct1"
+    }
+   ],
+   "rows": [
+    {
+     "expiry": "2026-12-24",
+     "dte": 27,
+     "strike": 300.0,
+     "bid": 1.74,
+     "ask": 1.89,
+     "iv": 0.34278000976562495,
+     "mid": 1.815
+    }
+   ],
+   "note": null,
+   "open": true
+  }
+ ],
  "notes": [
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
@@ -608,8 +663,8 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-11-27T11:26:39+00:00",
+ "generated_at": "2026-11-27T22:45:25+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.5
+ "runtime_s": 0.3
 }
