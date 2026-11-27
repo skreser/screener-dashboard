@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Screener Dashboard</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Screener Dashboard</h1>
+      <p class="sub" id="updated">Loading…</p>
+    </div>
+    <button id="reload" type="button" title="Reload data">↻ Reload</button>
+  </header>
+
+  <nav id="summary" class="summary" aria-label="Verdicts"></nav>
+  <main id="cards"></main>
+
+  <footer class="foot">
+    Data: Yahoo Finance via yfinance (unofficial, may be delayed). Not investment advice.
+    Times shown in your local time zone.
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

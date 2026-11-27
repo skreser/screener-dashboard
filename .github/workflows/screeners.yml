@@ -1,0 +1,67 @@
+# Runs the screeners, commits the JSON (history) and deploys docs/ to GitHub Pages.
+# Times are UTC. US session = 14:30-21:00 UTC in winter, 13:30-20:00 UTC in summer;
+# the schedule covers both, the code itself checks New York time.
+# GitHub often starts scheduled runs 5-30 minutes late.
+name: screeners
+
+on:
+  schedule:
+    - cron: "17 14-21 * * 1-5"   # hourly during the US session (incl. Berlin afternoon)
+    - cron: "47 21 * * 1-5"      # after the close (16:00 New York, winter and summer)
+  workflow_dispatch:             # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: ["screeners/**", "config.yaml", "run_all.py", "docs/index.html", "docs/assets/**"]
+
+permissions:
+  contents: write      # commit docs/data
+  pages: write         # deploy to Pages
+  id-token: write
+
+concurrency:           # never two runs at once (they would fight over the git push)
+  group: screeners
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run screeners
+        id: screeners
+        continue-on-error: true          # still deploy, the page shows the error card
+        run: python run_all.py
+
+      - name: Commit data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "data: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Report screener failure
+        if: steps.screeners.outcome == 'failure'
+        run: |
+          echo "::error::At least one screener failed - see the 'Run screeners' step log."
+          exit 1

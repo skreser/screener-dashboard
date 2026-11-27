@@ -1,0 +1,46 @@
+# Screeners shown on the dashboard, in this order.
+#   id      unique, becomes docs/data/<id>.json   (letters, digits, _ only)
+#   module  file in screeners/ (without .py)
+#   group   section heading on the dashboard
+#   params  passed to the module's run()
+# To add a screener: write screeners/<name>.py with run(params, data, prev),
+# then add an entry here. No front-end change needed.
+
+screeners:
+  - id: regime_csp_spy
+    title: SPY - SMA200 regime / CSP
+    group: Equities
+    module: regime_csp
+    params:
+      symbol: SPY
+      sweep_every_days: 7      # 81-combo sensitivity sweep, recomputed weekly
+      option_chain: true
+
+  - id: regime_csp_qqq
+    title: QQQ - SMA200 regime / CSP
+    group: Equities
+    module: regime_csp
+    params:
+      symbol: QQQ
+      sweep_every_days: 7
+      option_chain: true
+
+  - id: gdx_puts
+    title: GDX - dollar-filtered puts
+    group: Gold
+    module: dollar_put
+    params:
+      symbol: GDX
+      dollar: DX-Y.NYB         # UUP = the proxy the backtest was run on
+      dollar_name: DXY
+      rule: {type: new_high, lookback: 50, window: 10}
+
+  - id: gld_puts
+    title: GLD - dollar-filtered puts
+    group: Gold
+    module: dollar_put
+    params:
+      symbol: GLD
+      dollar: DX-Y.NYB
+      dollar_name: DXY
+      rule: {type: roc, days: 20, limit: 0.01}
