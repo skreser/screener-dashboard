@@ -1,7 +1,7 @@
 # Runs the screeners, commits the JSON (history) and deploys docs/ to GitHub Pages.
 # Times are UTC. US session = 14:30-21:00 UTC in winter, 13:30-20:00 UTC in summer;
 # the schedule covers both, the code itself checks New York time.
-# GitHub often starts scheduled runs 5-30 minutes late.
+# GitHub often starts scheduled runs 5-30 minutes late...
 name: screeners
 
 on:
