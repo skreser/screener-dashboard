@@ -14,13 +14,13 @@
   },
   {
    "label": "DXY",
-   "value": 104.01399993896484,
+   "value": 104.01000213623047,
    "fmt": "num2",
    "hint": "as of 2026-11-27"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.019345345018877858,
+   "value": 0.019306166239002387,
    "fmt": "pct1",
    "hint": null
   },
@@ -50,7 +50,7 @@
   },
   {
    "label": "Expiry",
-   "value": "2026-12-24 (27 DTE)",
+   "value": "2026-12-24 (26 DTE)",
    "fmt": "text",
    "hint": null
   },
@@ -64,7 +64,7 @@
    "label": "Premium (mid)",
    "value": 1.815,
    "fmt": "num2",
-   "hint": "0.60% yield, 8.2% p.a."
+   "hint": "0.60% yield, 8.5% p.a."
   }
  ],
  "charts": [
@@ -598,7 +598,7 @@
       104.32,
       103.81,
       103.67,
-      104.014
+      104.01
      ],
      "dashed": false
     }
@@ -644,7 +644,7 @@
    "rows": [
     {
      "expiry": "2026-12-24",
-     "dte": 27,
+     "dte": 26,
      "strike": 300.0,
      "bid": 1.74,
      "ask": 1.89,
@@ -663,8 +663,8 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-11-28T03:34:20+00:00",
+ "generated_at": "2026-11-28T10:32:12+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.4
+ "runtime_s": 0.3
 }
