@@ -1,22 +1,22 @@
 {
- "data_as_of": "2026-11-27",
- "provisional": false,
+ "data_as_of": "2026-11-30",
+ "provisional": true,
  "verdict": {
   "level": "no",
-  "text": "NO TRADE - DXY new 50-day high 3 bar(s) ago"
+  "text": "NO TRADE - DXY new 50-day high today"
  },
  "metrics": [
   {
    "label": "Dollar check",
-   "value": "SKIP - DXY new 50-day high 3 bar(s) ago",
+   "value": "SKIP - DXY new 50-day high today",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "DXY",
-   "value": 104.01000213623047,
+   "value": 104.5260009765625,
    "fmt": "num2",
-   "hint": "as of 2026-11-27"
+   "hint": "as of 2026-11-30"
   },
   {
    "label": "DXY prior 50d high",
@@ -26,21 +26,21 @@
   },
   {
    "label": "Price",
-   "value": 79.18000030517578,
+   "value": 78.48999786376953,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.7116096131014836,
+   "value": 0.6853058855434099,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 63.3065245553777,
+   "value": 63.33647856709183,
    "fmt": "num2",
-   "hint": "20.0% below price"
+   "hint": "19.3% below price"
   },
   {
    "label": "Listed strike",
@@ -50,7 +50,7 @@
   },
   {
    "label": "Expiry",
-   "value": "2026-12-24 (26 DTE)",
+   "value": "2026-12-31 (31 DTE)",
    "fmt": "text",
    "hint": null
   },
@@ -62,16 +62,15 @@
   },
   {
    "label": "Premium (mid)",
-   "value": 0.275,
+   "value": 0.36,
    "fmt": "num2",
-   "hint": "0.46% yield, 6.4% p.a."
+   "hint": "0.60% yield, 7.1% p.a."
   }
  ],
  "charts": [
   {
    "title": "GDX (raw close, 6 months)",
    "x": [
-    "2026-06-01",
     "2026-06-02",
     "2026-06-03",
     "2026-06-04",
@@ -196,13 +195,13 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
    ],
    "series": [
     {
      "name": "GDX",
      "values": [
-      86.68,
       88.05,
       85.0,
       86.4,
@@ -327,7 +326,8 @@
       72.8,
       71.37,
       73.89,
-      79.18
+      79.18,
+      78.49
      ],
      "dashed": false
     }
@@ -342,7 +342,6 @@
   {
    "title": "DXY (6 months)",
    "x": [
-    "2026-06-01",
     "2026-06-02",
     "2026-06-03",
     "2026-06-04",
@@ -467,13 +466,13 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
    ],
    "series": [
     {
      "name": "DXY",
      "values": [
-      99.2,
       99.22,
       99.53,
       99.41,
@@ -598,14 +597,14 @@
       104.32,
       103.81,
       103.67,
-      104.01
+      104.01,
+      104.526
      ],
      "dashed": false
     },
     {
      "name": "prior 50d high",
      "values": [
-      100.51,
       100.51,
       100.51,
       100.51,
@@ -730,6 +729,7 @@
       103.9,
       104.32,
       104.32,
+      104.32,
       104.32
      ],
      "dashed": true
@@ -775,13 +775,13 @@
    ],
    "rows": [
     {
-     "expiry": "2026-12-24",
-     "dte": 26,
+     "expiry": "2026-12-31",
+     "dte": 31,
      "strike": 60.0,
-     "bid": 0.17,
-     "ask": 0.38,
-     "iv": 0.6367223828125,
-     "mid": 0.275
+     "bid": 0.25,
+     "ask": 0.47,
+     "iv": 0.6054726953125001,
+     "mid": 0.36
     }
    ],
    "note": null,
@@ -789,14 +789,15 @@
   }
  ],
  "notes": [
+  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-11-28T10:32:11+00:00",
+ "generated_at": "2026-11-30T17:33:25+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.6
+ "runtime_s": 0.7
 }
