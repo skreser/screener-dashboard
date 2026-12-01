@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:47:10+00:00",
+ "generated_at": "2026-12-01T10:14:29+00:00",
  "screeners": [
   {
    "id": "regime_csp_spy",
@@ -12,7 +12,7 @@
    "data_as_of": "2026-11-30",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-01T04:47:07+00:00"
+   "generated_at": "2026-12-01T10:14:25+00:00"
   },
   {
    "id": "regime_csp_qqq",
@@ -25,7 +25,7 @@
    "data_as_of": "2026-11-30",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-01T04:47:08+00:00"
+   "generated_at": "2026-12-01T10:14:26+00:00"
   },
   {
    "id": "gdx_puts",
@@ -33,12 +33,12 @@
    "group": "Gold",
    "verdict": {
     "level": "no",
-    "text": "NO TRADE - DXY new 50-day high today"
+    "text": "NO TRADE - DXY new 50-day high 1 bar(s) ago"
    },
    "data_as_of": "2026-11-30",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-01T04:47:09+00:00"
+   "generated_at": "2026-12-01T10:14:27+00:00"
   },
   {
    "id": "gld_puts",
@@ -51,7 +51,7 @@
    "data_as_of": "2026-11-30",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-01T04:47:10+00:00"
+   "generated_at": "2026-12-01T10:14:28+00:00"
   }
  ]
 }
