@@ -1,6 +1,6 @@
 {
- "data_as_of": "2026-12-01",
- "provisional": false,
+ "data_as_of": "2026-12-02",
+ "provisional": true,
  "verdict": {
   "level": "no",
   "text": "NO TRADE - DXY new 50-day high today"
@@ -14,7 +14,7 @@
   },
   {
    "label": "DXY",
-   "value": 104.75599670410156,
+   "value": 104.85700225830078,
    "fmt": "num2",
    "hint": "as of 2026-12-02"
   },
@@ -26,21 +26,21 @@
   },
   {
    "label": "Price",
-   "value": 78.13999938964844,
+   "value": 78.79000091552734,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.6801471593769942,
+   "value": 0.6769625561877413,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 63.16761323555676,
+   "value": 63.76375538996286,
    "fmt": "num2",
-   "hint": "19.2% below price"
+   "hint": "19.1% below price"
   },
   {
    "label": "Listed strike",
@@ -59,13 +59,18 @@
    "value": 6000.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
+  },
+  {
+   "label": "Premium (mid)",
+   "value": 0.225,
+   "fmt": "num2",
+   "hint": "0.38% yield, 4.7% p.a."
   }
  ],
  "charts": [
   {
    "title": "GDX (raw close, 6 months)",
    "x": [
-    "2026-06-03",
     "2026-06-04",
     "2026-06-05",
     "2026-06-08",
@@ -190,13 +195,13 @@
     "2026-11-25",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ],
    "series": [
     {
      "name": "GDX",
      "values": [
-      85.0,
       86.4,
       78.84,
       78.67,
@@ -321,7 +326,8 @@
       73.89,
       79.18,
       77.99,
-      78.14
+      78.14,
+      78.79
      ],
      "dashed": false
     }
@@ -592,7 +598,7 @@
       104.01,
       104.39,
       104.72,
-      104.756
+      104.857
      ],
      "dashed": false
     },
@@ -732,16 +738,66 @@
    "refs": []
   }
  ],
- "tables": [],
+ "tables": [
+  {
+   "title": "Selected put",
+   "columns": [
+    {
+     "key": "expiry",
+     "label": "Expiry",
+     "fmt": "text"
+    },
+    {
+     "key": "dte",
+     "label": "DTE",
+     "fmt": "int"
+    },
+    {
+     "key": "strike",
+     "label": "Strike",
+     "fmt": "num2"
+    },
+    {
+     "key": "bid",
+     "label": "Bid",
+     "fmt": "num2"
+    },
+    {
+     "key": "ask",
+     "label": "Ask",
+     "fmt": "num2"
+    },
+    {
+     "key": "iv",
+     "label": "IV",
+     "fmt": "pct1"
+    }
+   ],
+   "rows": [
+    {
+     "expiry": "2026-12-31",
+     "dte": 29,
+     "strike": 60.0,
+     "bid": 0.11,
+     "ask": 0.34,
+     "iv": 0.5712933496093751,
+     "mid": 0.225
+    }
+   ],
+   "note": null,
+   "open": true
+  }
+ ],
  "notes": [
+  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-02T12:31:38+00:00",
+ "generated_at": "2026-12-02T17:03:05+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.6
+ "runtime_s": 0.7
 }
