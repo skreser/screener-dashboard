@@ -1,6 +1,6 @@
 {
  "data_as_of": "2026-12-03",
- "provisional": true,
+ "provisional": false,
  "verdict": {
   "level": "no",
   "text": "NO TRADE - DXY new 50-day high today"
@@ -14,7 +14,7 @@
   },
   {
    "label": "DXY",
-   "value": 105.06500244140625,
+   "value": 105.06900024414062,
    "fmt": "num2",
    "hint": "as of 2026-12-03"
   },
@@ -26,21 +26,21 @@
   },
   {
    "label": "Price",
-   "value": 81.70500183105469,
+   "value": 81.0999984741211,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.6096672460360251,
+   "value": 0.6056836583891525,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 67.67181733501751,
+   "value": 67.26174026596229,
    "fmt": "num2",
-   "hint": "17.2% below price"
+   "hint": "17.1% below price"
   },
   {
    "label": "Listed strike",
@@ -62,9 +62,9 @@
   },
   {
    "label": "Premium (mid)",
-   "value": 0.395,
+   "value": 0.38,
    "fmt": "num2",
-   "hint": "0.59% yield, 7.7% p.a."
+   "hint": "0.57% yield, 7.4% p.a."
   }
  ],
  "charts": [
@@ -327,7 +327,7 @@
       77.99,
       78.14,
       79.58,
-      81.705
+      81.1
      ],
      "dashed": false
     }
@@ -598,7 +598,7 @@
       104.39,
       104.72,
       104.84,
-      105.065
+      105.069
      ],
      "dashed": false
     },
@@ -778,10 +778,10 @@
      "expiry": "2026-12-31",
      "dte": 28,
      "strike": 67.0,
-     "bid": 0.2,
-     "ask": 0.59,
-     "iv": 0.5063525927734375,
-     "mid": 0.395
+     "bid": 0.27,
+     "ask": 0.49,
+     "iv": 0.5205126074218749,
+     "mid": 0.38
     }
    ],
    "note": null,
@@ -789,14 +789,13 @@
   }
  ],
  "notes": [
-  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-03T16:41:21+00:00",
+ "generated_at": "2026-12-03T21:13:15+00:00",
  "error": null,
  "stale": false,
  "runtime_s": 0.8

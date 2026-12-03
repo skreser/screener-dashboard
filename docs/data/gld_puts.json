@@ -1,6 +1,6 @@
 {
  "data_as_of": "2026-12-03",
- "provisional": true,
+ "provisional": false,
  "verdict": {
   "level": "no",
   "text": "NO TRADE - DXY 20-day change +3.5% (limit +1.0%)"
@@ -14,31 +14,31 @@
   },
   {
    "label": "DXY",
-   "value": 105.06500244140625,
+   "value": 105.06900024414062,
    "fmt": "num2",
    "hint": "as of 2026-12-03"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.035021182448649935,
+   "value": 0.0350605657867471,
    "fmt": "pct1",
    "hint": null
   },
   {
    "label": "Price",
-   "value": 342.8349914550781,
+   "value": 342.70001220703125,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.31250608655044737,
+   "value": 0.31207364498316215,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 312.6522732136727,
+   "value": 312.5709273326357,
    "fmt": "num2",
    "hint": "8.8% below price"
   },
@@ -62,9 +62,9 @@
   },
   {
    "label": "Premium (mid)",
-   "value": 1.415,
+   "value": 1.49,
    "fmt": "num2",
-   "hint": "0.45% yield, 5.9% p.a."
+   "hint": "0.48% yield, 6.2% p.a."
   }
  ],
  "charts": [
@@ -327,7 +327,7 @@
       332.15,
       330.62,
       335.41,
-      342.835
+      342.7
      ],
      "dashed": false
     }
@@ -598,7 +598,7 @@
       104.39,
       104.72,
       104.84,
-      105.065
+      105.069
      ],
      "dashed": false
     }
@@ -646,10 +646,10 @@
      "expiry": "2026-12-31",
      "dte": 28,
      "strike": 312.0,
-     "bid": 1.34,
-     "ask": 1.49,
-     "iv": 0.28137925659179686,
-     "mid": 1.415
+     "bid": 1.43,
+     "ask": 1.55,
+     "iv": 0.2838206384277343,
+     "mid": 1.49
     }
    ],
    "note": null,
@@ -657,14 +657,13 @@
   }
  ],
  "notes": [
-  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-03T16:41:21+00:00",
+ "generated_at": "2026-12-03T21:13:16+00:00",
  "error": null,
  "stale": false,
  "runtime_s": 0.4
