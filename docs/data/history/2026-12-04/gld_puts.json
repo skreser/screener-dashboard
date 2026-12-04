@@ -3,24 +3,24 @@
  "provisional": false,
  "verdict": {
   "level": "no",
-  "text": "NO TRADE - DXY 20-day change +3.6% (limit +1.0%)"
+  "text": "NO TRADE - DXY 20-day change +3.7% (limit +1.0%)"
  },
  "metrics": [
   {
    "label": "Dollar check",
-   "value": "SKIP - DXY 20-day change +3.6% (limit +1.0%)",
+   "value": "SKIP - DXY 20-day change +3.7% (limit +1.0%)",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "DXY",
-   "value": 105.23500061035156,
+   "value": 105.25800323486328,
    "fmt": "num2",
    "hint": "as of 2026-12-04"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.03628751795030061,
+   "value": 0.036514033202102336,
    "fmt": "pct1",
    "hint": null
   },
@@ -592,7 +592,7 @@
       104.72,
       104.84,
       105.04,
-      105.235
+      105.258
      ],
      "dashed": false
     }
@@ -608,7 +608,7 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-04T09:12:42+00:00",
+ "generated_at": "2026-12-04T10:50:01+00:00",
  "error": null,
  "stale": false,
  "runtime_s": 0.4
