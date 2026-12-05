@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:03:55+00:00",
+ "generated_at": "2026-12-05T03:09:34+00:00",
  "screeners": [
   {
    "id": "regime_csp_spy",
@@ -12,7 +12,7 @@
    "data_as_of": "2026-12-04",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-04T22:03:48+00:00"
+   "generated_at": "2026-12-05T03:09:32+00:00"
   },
   {
    "id": "regime_csp_qqq",
@@ -25,7 +25,7 @@
    "data_as_of": "2026-12-04",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-04T22:03:51+00:00"
+   "generated_at": "2026-12-05T03:09:33+00:00"
   },
   {
    "id": "gdx_puts",
@@ -38,7 +38,7 @@
    "data_as_of": "2026-12-04",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-04T22:03:54+00:00"
+   "generated_at": "2026-12-05T03:09:33+00:00"
   },
   {
    "id": "gld_puts",
@@ -51,7 +51,7 @@
    "data_as_of": "2026-12-04",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-04T22:03:55+00:00"
+   "generated_at": "2026-12-05T03:09:34+00:00"
   }
  ]
 }

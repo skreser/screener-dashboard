@@ -14,13 +14,13 @@
   },
   {
    "label": "DXY",
-   "value": 104.94400024414062,
+   "value": 104.94499969482422,
    "fmt": "num2",
    "hint": "as of 2026-12-04"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.03342193097377821,
+   "value": 0.03343177292999244,
    "fmt": "pct1",
    "hint": null
   },
@@ -598,7 +598,7 @@
       104.72,
       104.84,
       105.04,
-      104.944
+      104.945
      ],
      "dashed": false
     }
@@ -648,7 +648,7 @@
      "strike": 316.0,
      "bid": 1.64,
      "ask": 1.77,
-     "iv": 0.29834686035156244,
+     "iv": 0.30383996948242187,
      "mid": 1.705
     }
    ],
@@ -663,7 +663,7 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-04T22:03:55+00:00",
+ "generated_at": "2026-12-05T03:09:34+00:00",
  "error": null,
  "stale": false,
  "runtime_s": 0.3
