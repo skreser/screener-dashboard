@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:18:47+00:00",
+ "generated_at": "2026-12-09T00:50:10+00:00",
  "screeners": [
   {
    "id": "regime_csp_spy",
@@ -9,10 +9,10 @@
     "level": "caution",
     "text": "CSP 30-45 DTE, ~10\u0394: CAUTION - only reduced size or as a put spread"
    },
-   "data_as_of": "2026-12-07",
+   "data_as_of": "2026-12-08",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-08T07:18:43+00:00"
+   "generated_at": "2026-12-09T00:50:06+00:00"
   },
   {
    "id": "regime_csp_qqq",
@@ -22,10 +22,10 @@
     "level": "caution",
     "text": "CSP 30-45 DTE, ~10\u0394: CAUTION - only reduced size or as a put spread"
    },
-   "data_as_of": "2026-12-07",
+   "data_as_of": "2026-12-08",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-08T07:18:45+00:00"
+   "generated_at": "2026-12-09T00:50:07+00:00"
   },
   {
    "id": "gdx_puts",
@@ -35,10 +35,10 @@
     "level": "no",
     "text": "NO TRADE - DXY new 50-day high 3 bar(s) ago"
    },
-   "data_as_of": "2026-12-07",
+   "data_as_of": "2026-12-08",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-08T07:18:46+00:00"
+   "generated_at": "2026-12-09T00:50:08+00:00"
   },
   {
    "id": "gld_puts",
@@ -46,12 +46,12 @@
    "group": "Gold",
    "verdict": {
     "level": "no",
-    "text": "NO TRADE - DXY 20-day change +2.9% (limit +1.0%)"
+    "text": "NO TRADE - DXY 20-day change +3.1% (limit +1.0%)"
    },
-   "data_as_of": "2026-12-07",
+   "data_as_of": "2026-12-08",
    "provisional": false,
    "error": null,
-   "generated_at": "2026-12-08T07:18:46+00:00"
+   "generated_at": "2026-12-09T00:50:09+00:00"
   }
  ]
 }
