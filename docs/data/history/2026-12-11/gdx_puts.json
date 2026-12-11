@@ -14,7 +14,7 @@
   },
   {
    "label": "DXY",
-   "value": 105.57099914550781,
+   "value": 105.0790023803711,
    "fmt": "num2",
    "hint": "as of 2026-12-11"
   },
@@ -592,7 +592,7 @@
       104.74,
       104.65,
       105.67,
-      105.571
+      105.079
      ],
      "dashed": false
     },
@@ -740,8 +740,8 @@
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-11T07:11:07+00:00",
+ "generated_at": "2026-12-11T11:11:37+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.6
+ "runtime_s": 0.8
 }
