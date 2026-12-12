@@ -1,5 +1,5 @@
 {
- "data_as_of": "2026-12-10",
+ "data_as_of": "2026-12-11",
  "provisional": false,
  "verdict": {
   "level": "no",
@@ -14,7 +14,7 @@
   },
   {
    "label": "DXY",
-   "value": 105.0790023803711,
+   "value": 105.51000213623047,
    "fmt": "num2",
    "hint": "as of 2026-12-11"
   },
@@ -26,46 +26,51 @@
   },
   {
    "label": "Price",
-   "value": 78.48999786376953,
+   "value": 78.86000061035156,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.6131176148658654,
+   "value": 0.5984750377634988,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 64.93270935363842,
+   "value": 65.56410660237094,
    "fmt": "num2",
-   "hint": "17.3% below price"
+   "hint": "16.9% below price"
   },
   {
    "label": "Listed strike",
-   "value": 64.5,
+   "value": 65.0,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "Expiry",
-   "value": "2027-01-08 (28 DTE)",
+   "value": "2027-01-08 (27 DTE)",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "Collateral",
-   "value": 6450.0,
+   "value": 6500.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
+  },
+  {
+   "label": "Premium (mid)",
+   "value": 0.35000000000000003,
+   "fmt": "num2",
+   "hint": "0.54% yield, 7.3% p.a."
   }
  ],
  "charts": [
   {
    "title": "GDX (raw close, 6 months)",
    "x": [
-    "2026-06-12",
     "2026-06-15",
     "2026-06-16",
     "2026-06-17",
@@ -190,13 +195,13 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "series": [
     {
      "name": "GDX",
      "values": [
-      80.03,
       85.27,
       87.24,
       84.36,
@@ -321,15 +326,16 @@
       82.2,
       81.49,
       84.27,
-      78.49
+      78.49,
+      78.86
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 64.5",
-     "value": 64.5
+     "label": "strike 65",
+     "value": 65.0
     }
    ]
   },
@@ -592,7 +598,7 @@
       104.74,
       104.65,
       105.67,
-      105.079
+      105.51
      ],
      "dashed": false
     },
@@ -732,7 +738,56 @@
    "refs": []
   }
  ],
- "tables": [],
+ "tables": [
+  {
+   "title": "Selected put",
+   "columns": [
+    {
+     "key": "expiry",
+     "label": "Expiry",
+     "fmt": "text"
+    },
+    {
+     "key": "dte",
+     "label": "DTE",
+     "fmt": "int"
+    },
+    {
+     "key": "strike",
+     "label": "Strike",
+     "fmt": "num2"
+    },
+    {
+     "key": "bid",
+     "label": "Bid",
+     "fmt": "num2"
+    },
+    {
+     "key": "ask",
+     "label": "Ask",
+     "fmt": "num2"
+    },
+    {
+     "key": "iv",
+     "label": "IV",
+     "fmt": "pct1"
+    }
+   ],
+   "rows": [
+    {
+     "expiry": "2027-01-08",
+     "dte": 27,
+     "strike": 65.0,
+     "bid": 0.16,
+     "ask": 0.54,
+     "iv": 0.5532271240234375,
+     "mid": 0.35000000000000003
+    }
+   ],
+   "note": null,
+   "open": true
+  }
+ ],
  "notes": [
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
@@ -740,8 +795,8 @@
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-11T11:11:37+00:00",
+ "generated_at": "2026-12-12T07:07:16+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.8
+ "runtime_s": 0.7
 }
