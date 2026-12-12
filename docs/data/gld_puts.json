@@ -663,8 +663,8 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-12T07:07:17+00:00",
+ "generated_at": "2026-12-12T11:32:35+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.4
+ "runtime_s": 0.2
 }
