@@ -1,22 +1,22 @@
 {
- "data_as_of": "2026-12-18",
+ "data_as_of": "2026-12-21",
  "provisional": false,
  "verdict": {
   "level": "no",
-  "text": "NO TRADE - DXY new 50-day high 2 bar(s) ago"
+  "text": "NO TRADE - DXY new 50-day high 3 bar(s) ago"
  },
  "metrics": [
   {
    "label": "Dollar check",
-   "value": "SKIP - DXY new 50-day high 2 bar(s) ago",
+   "value": "SKIP - DXY new 50-day high 3 bar(s) ago",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "DXY",
-   "value": 106.44100189208984,
+   "value": 106.1760025024414,
    "fmt": "num2",
-   "hint": "as of 2026-12-18"
+   "hint": "as of 2026-12-21"
   },
   {
    "label": "DXY prior 50d high",
@@ -26,21 +26,21 @@
   },
   {
    "label": "Price",
-   "value": 77.06999969482422,
+   "value": 76.47000122070312,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.5445508497560204,
+   "value": 0.5072207083089497,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 65.24670471932268,
+   "value": 65.54295448097015,
    "fmt": "num2",
-   "hint": "15.3% below price"
+   "hint": "14.3% below price"
   },
   {
    "label": "Listed strike",
@@ -50,7 +50,7 @@
   },
   {
    "label": "Expiry",
-   "value": "2027-01-15 (28 DTE)",
+   "value": "2027-01-15 (25 DTE)",
    "fmt": "text",
    "hint": null
   },
@@ -62,16 +62,15 @@
   },
   {
    "label": "Premium (mid)",
-   "value": 0.41000000000000003,
+   "value": 0.365,
    "fmt": "num2",
-   "hint": "0.63% yield, 8.2% p.a."
+   "hint": "0.56% yield, 8.2% p.a."
   }
  ],
  "charts": [
   {
    "title": "GDX (raw close, 6 months)",
    "x": [
-    "2026-06-23",
     "2026-06-24",
     "2026-06-25",
     "2026-06-26",
@@ -196,13 +195,13 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "series": [
     {
      "name": "GDX",
      "values": [
-      77.66,
       74.59,
       75.67,
       77.0,
@@ -327,7 +326,8 @@
       76.47,
       75.78,
       77.26,
-      77.07
+      77.07,
+      76.47
      ],
      "dashed": false
     }
@@ -342,7 +342,6 @@
   {
    "title": "DXY (6 months)",
    "x": [
-    "2026-06-23",
     "2026-06-24",
     "2026-06-25",
     "2026-06-26",
@@ -467,13 +466,13 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "series": [
     {
      "name": "DXY",
      "values": [
-      101.41,
       101.61,
       101.43,
       101.36,
@@ -598,14 +597,14 @@
       105.72,
       106.62,
       106.05,
-      106.441
+      106.29,
+      106.176
      ],
      "dashed": false
     },
     {
      "name": "prior 50d high",
      "values": [
-      101.02,
       101.41,
       101.61,
       101.61,
@@ -730,6 +729,7 @@
       105.92,
       105.92,
       106.62,
+      106.62,
       106.62
      ],
      "dashed": true
@@ -776,12 +776,12 @@
    "rows": [
     {
      "expiry": "2027-01-15",
-     "dte": 28,
+     "dte": 25,
      "strike": 65.0,
-     "bid": 0.32,
-     "ask": 0.5,
-     "iv": 0.49561051269531253,
-     "mid": 0.41000000000000003
+     "bid": 0.31,
+     "ask": 0.42,
+     "iv": 0.47461462890625,
+     "mid": 0.365
     }
    ],
    "note": null,
@@ -795,8 +795,8 @@
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-19T00:55:05+00:00",
+ "generated_at": "2026-12-21T22:08:10+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 1.0
+ "runtime_s": 0.7
 }
