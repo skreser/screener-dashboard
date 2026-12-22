@@ -1,22 +1,22 @@
 {
- "data_as_of": "2026-12-21",
- "provisional": false,
+ "data_as_of": "2026-12-22",
+ "provisional": true,
  "verdict": {
   "level": "no",
-  "text": "NO TRADE - DXY new 50-day high 3 bar(s) ago"
+  "text": "NO TRADE - DXY new 50-day high 4 bar(s) ago"
  },
  "metrics": [
   {
    "label": "Dollar check",
-   "value": "SKIP - DXY new 50-day high 3 bar(s) ago",
+   "value": "SKIP - DXY new 50-day high 4 bar(s) ago",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "DXY",
-   "value": 106.25900268554688,
+   "value": 106.11499786376953,
    "fmt": "num2",
-   "hint": "as of 2026-12-21"
+   "hint": "as of 2026-12-22"
   },
   {
    "label": "DXY prior 50d high",
@@ -26,52 +26,51 @@
   },
   {
    "label": "Price",
-   "value": 76.47000122070312,
+   "value": 76.03500366210938,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.5049043445005834,
+   "value": 0.4601702074158856,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 65.59285586548702,
+   "value": 66.17795736093845,
    "fmt": "num2",
-   "hint": "14.2% below price"
+   "hint": "13.0% below price"
   },
   {
    "label": "Listed strike",
-   "value": 65.0,
+   "value": 66.0,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "Expiry",
-   "value": "2027-01-15 (25 DTE)",
+   "value": "2027-01-22 (31 DTE)",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "Collateral",
-   "value": 6500.0,
+   "value": 6600.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
   },
   {
    "label": "Premium (mid)",
-   "value": 0.365,
+   "value": 0.565,
    "fmt": "num2",
-   "hint": "0.56% yield, 8.2% p.a."
+   "hint": "0.86% yield, 10.1% p.a."
   }
  ],
  "charts": [
   {
    "title": "GDX (raw close, 6 months)",
    "x": [
-    "2026-06-24",
     "2026-06-25",
     "2026-06-26",
     "2026-06-29",
@@ -196,13 +195,13 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "series": [
     {
      "name": "GDX",
      "values": [
-      74.59,
       75.67,
       77.0,
       75.68,
@@ -327,22 +326,22 @@
       75.78,
       77.26,
       77.07,
-      76.47
+      76.47,
+      76.035
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 65",
-     "value": 65.0
+     "label": "strike 66",
+     "value": 66.0
     }
    ]
   },
   {
    "title": "DXY (6 months)",
    "x": [
-    "2026-06-24",
     "2026-06-25",
     "2026-06-26",
     "2026-06-29",
@@ -467,13 +466,13 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "series": [
     {
      "name": "DXY",
      "values": [
-      101.61,
       101.43,
       101.36,
       101.11,
@@ -598,14 +597,14 @@
       106.62,
       106.05,
       106.29,
-      106.259
+      106.16,
+      106.115
      ],
      "dashed": false
     },
     {
      "name": "prior 50d high",
      "values": [
-      101.41,
       101.61,
       101.61,
       101.61,
@@ -730,6 +729,7 @@
       105.92,
       106.62,
       106.62,
+      106.62,
       106.62
      ],
      "dashed": true
@@ -775,13 +775,13 @@
    ],
    "rows": [
     {
-     "expiry": "2027-01-15",
-     "dte": 25,
-     "strike": 65.0,
-     "bid": 0.31,
-     "ask": 0.42,
-     "iv": 0.48389187988281257,
-     "mid": 0.365
+     "expiry": "2027-01-22",
+     "dte": 31,
+     "strike": 66.0,
+     "bid": 0.47,
+     "ask": 0.66,
+     "iv": 0.4419001123046875,
+     "mid": 0.565
     }
    ],
    "note": null,
@@ -789,13 +789,14 @@
   }
  ],
  "notes": [
+  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-22T02:53:56+00:00",
+ "generated_at": "2026-12-22T20:27:46+00:00",
  "error": null,
  "stale": false,
  "runtime_s": 0.7
