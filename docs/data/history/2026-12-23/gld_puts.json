@@ -1,50 +1,50 @@
 {
- "data_as_of": "2026-12-23",
+ "data_as_of": "2026-12-22",
  "provisional": false,
  "verdict": {
   "level": "no",
-  "text": "NO TRADE - DXY 20-day change +1.9% (limit +1.0%)"
+  "text": "NO TRADE - DXY 20-day change +2.4% (limit +1.0%)"
  },
  "metrics": [
   {
    "label": "Dollar check",
-   "value": "SKIP - DXY 20-day change +1.9% (limit +1.0%)",
+   "value": "SKIP - DXY 20-day change +2.4% (limit +1.0%)",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "DXY",
-   "value": 106.35199737548828,
+   "value": 106.2509994506836,
    "fmt": "num2",
    "hint": "as of 2026-12-23"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.019478505431445914,
+   "value": 0.02351413110006151,
    "fmt": "pct1",
    "hint": null
   },
   {
    "label": "Price",
-   "value": 331.30999755859375,
+   "value": 329.67999267578125,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.2647807228998715,
+   "value": 0.26528052155753656,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 306.5964192337148,
+   "value": 305.04158244170605,
    "fmt": "num2",
    "hint": "7.5% below price"
   },
   {
    "label": "Listed strike",
-   "value": 306.0,
+   "value": 305.0,
    "fmt": "num2",
    "hint": null
   },
@@ -56,15 +56,15 @@
   },
   {
    "label": "Collateral",
-   "value": 30600.0,
+   "value": 30500.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
   },
   {
    "label": "Premium (mid)",
-   "value": 1.7349999999999999,
+   "value": 1.63,
    "fmt": "num2",
-   "hint": "0.57% yield, 6.9% p.a."
+   "hint": "0.53% yield, 6.5% p.a."
   }
  ],
  "charts": [
@@ -196,7 +196,7 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-23"
+    "2026-12-22"
    ],
    "series": [
     {
@@ -327,22 +327,21 @@
       339.19,
       333.99,
       331.29,
-      331.31
+      329.68
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 306",
-     "value": 306.0
+     "label": "strike 305",
+     "value": 305.0
     }
    ]
   },
   {
    "title": "DXY (6 months)",
    "x": [
-    "2026-06-25",
     "2026-06-26",
     "2026-06-29",
     "2026-06-30",
@@ -467,13 +466,13 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
+    "2026-12-22",
     "2026-12-23"
    ],
    "series": [
     {
      "name": "DXY",
      "values": [
-      101.43,
       101.36,
       101.11,
       101.19,
@@ -598,7 +597,8 @@
       106.05,
       106.29,
       106.16,
-      106.352
+      106.11,
+      106.251
      ],
      "dashed": false
     }
@@ -645,11 +645,11 @@
     {
      "expiry": "2027-01-22",
      "dte": 30,
-     "strike": 306.0,
-     "bid": 1.67,
-     "ask": 1.8,
-     "iv": 0.2629468237304688,
-     "mid": 1.7349999999999999
+     "strike": 305.0,
+     "bid": 1.57,
+     "ask": 1.69,
+     "iv": 0.26489992919921873,
+     "mid": 1.63
     }
    ],
    "note": null,
@@ -663,8 +663,8 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-24T00:29:18+00:00",
+ "generated_at": "2026-12-24T01:58:24+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.3
+ "runtime_s": 0.5
 }
