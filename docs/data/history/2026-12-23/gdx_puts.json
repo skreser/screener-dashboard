@@ -1,6 +1,6 @@
 {
  "data_as_of": "2026-12-23",
- "provisional": true,
+ "provisional": false,
  "verdict": {
   "level": "no",
   "text": "NO TRADE - DXY new 50-day high 4 bar(s) ago"
@@ -14,7 +14,7 @@
   },
   {
    "label": "DXY",
-   "value": 106.37699890136719,
+   "value": 106.35199737548828,
    "fmt": "num2",
    "hint": "as of 2026-12-23"
   },
@@ -26,25 +26,25 @@
   },
   {
    "label": "Price",
-   "value": 76.87879943847656,
+   "value": 77.18000030517578,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.45916287891290286,
+   "value": 0.4596072630057242,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 66.93418178294188,
+   "value": 67.18675872190737,
    "fmt": "num2",
    "hint": "12.9% below price"
   },
   {
    "label": "Listed strike",
-   "value": 66.0,
+   "value": 67.0,
    "fmt": "num2",
    "hint": null
   },
@@ -56,15 +56,15 @@
   },
   {
    "label": "Collateral",
-   "value": 6600.0,
+   "value": 6700.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
   },
   {
    "label": "Premium (mid)",
-   "value": 0.465,
+   "value": 0.51,
    "fmt": "num2",
-   "hint": "0.70% yield, 8.6% p.a."
+   "hint": "0.76% yield, 9.3% p.a."
   }
  ],
  "charts": [
@@ -327,15 +327,15 @@
       77.26,
       77.07,
       76.47,
-      76.8788
+      77.18
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 66",
-     "value": 66.0
+     "label": "strike 67",
+     "value": 67.0
     }
    ]
   },
@@ -598,7 +598,7 @@
       106.05,
       106.29,
       106.16,
-      106.377
+      106.352
      ],
      "dashed": false
     },
@@ -777,11 +777,11 @@
     {
      "expiry": "2027-01-22",
      "dte": 30,
-     "strike": 66.0,
-     "bid": 0.39,
-     "ask": 0.54,
-     "iv": 0.44434149414062496,
-     "mid": 0.465
+     "strike": 67.0,
+     "bid": 0.41,
+     "ask": 0.61,
+     "iv": 0.44336494140625,
+     "mid": 0.51
     }
    ],
    "note": null,
@@ -789,14 +789,13 @@
   }
  ],
  "notes": [
-  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-23T20:00:25+00:00",
+ "generated_at": "2026-12-24T00:29:18+00:00",
  "error": null,
  "stale": false,
  "runtime_s": 0.5

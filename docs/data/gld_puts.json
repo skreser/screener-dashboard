@@ -1,50 +1,50 @@
 {
  "data_as_of": "2026-12-23",
- "provisional": true,
+ "provisional": false,
  "verdict": {
   "level": "no",
-  "text": "NO TRADE - DXY 20-day change +2.0% (limit +1.0%)"
+  "text": "NO TRADE - DXY 20-day change +1.9% (limit +1.0%)"
  },
  "metrics": [
   {
    "label": "Dollar check",
-   "value": "SKIP - DXY 20-day change +2.0% (limit +1.0%)",
+   "value": "SKIP - DXY 20-day change +1.9% (limit +1.0%)",
    "fmt": "text",
    "hint": null
   },
   {
    "label": "DXY",
-   "value": 106.37699890136719,
+   "value": 106.35199737548828,
    "fmt": "num2",
    "hint": "as of 2026-12-23"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.019718167298317546,
+   "value": 0.019478505431445914,
    "fmt": "pct1",
    "hint": null
   },
   {
    "label": "Price",
-   "value": 330.5299987792969,
+   "value": 331.30999755859375,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.26487538083579204,
+   "value": 0.2647807228998715,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 305.8657891128381,
+   "value": 306.5964192337148,
    "fmt": "num2",
    "hint": "7.5% below price"
   },
   {
    "label": "Listed strike",
-   "value": 305.0,
+   "value": 306.0,
    "fmt": "num2",
    "hint": null
   },
@@ -56,7 +56,7 @@
   },
   {
    "label": "Collateral",
-   "value": 30500.0,
+   "value": 30600.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
   },
@@ -327,15 +327,15 @@
       339.19,
       333.99,
       331.29,
-      330.53
+      331.31
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 305",
-     "value": 305.0
+     "label": "strike 306",
+     "value": 306.0
     }
    ]
   },
@@ -598,7 +598,7 @@
       106.05,
       106.29,
       106.16,
-      106.377
+      106.352
      ],
      "dashed": false
     }
@@ -645,10 +645,10 @@
     {
      "expiry": "2027-01-22",
      "dte": 30,
-     "strike": 305.0,
-     "bid": 1.69,
-     "ask": 1.78,
-     "iv": 0.25989509643554687,
+     "strike": 306.0,
+     "bid": 1.67,
+     "ask": 1.8,
+     "iv": 0.2629468237304688,
      "mid": 1.7349999999999999
     }
    ],
@@ -657,15 +657,14 @@
   }
  ],
  "notes": [
-  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-23T20:00:25+00:00",
+ "generated_at": "2026-12-24T00:29:18+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.2
+ "runtime_s": 0.3
 }
