@@ -1,5 +1,5 @@
 {
- "data_as_of": "2026-12-24",
+ "data_as_of": "2026-12-23",
  "provisional": false,
  "verdict": {
   "level": "no",
@@ -26,25 +26,25 @@
   },
   {
    "label": "Price",
-   "value": 77.72000122070312,
+   "value": 77.18000030517578,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.439919168584274,
+   "value": 0.45398038557315884,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 68.08791387770388,
+   "value": 67.30910392849816,
    "fmt": "num2",
-   "hint": "12.4% below price"
+   "hint": "12.8% below price"
   },
   {
    "label": "Listed strike",
-   "value": 68.0,
+   "value": 67.0,
    "fmt": "num2",
    "hint": null
   },
@@ -56,21 +56,22 @@
   },
   {
    "label": "Collateral",
-   "value": 6800.0,
+   "value": 6700.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
   },
   {
    "label": "Premium (mid)",
-   "value": 0.505,
+   "value": 0.43,
    "fmt": "num2",
-   "hint": "0.74% yield, 9.3% p.a."
+   "hint": "0.64% yield, 8.1% p.a."
   }
  ],
  "charts": [
   {
    "title": "GDX (raw close, 6 months)",
    "x": [
+    "2026-06-26",
     "2026-06-29",
     "2026-06-30",
     "2026-07-01",
@@ -195,13 +196,13 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23",
-    "2026-12-24"
+    "2026-12-23"
    ],
    "series": [
     {
      "name": "GDX",
      "values": [
+      77.0,
       75.68,
       75.45,
       75.07,
@@ -326,16 +327,15 @@
       77.07,
       76.47,
       76.05,
-      77.18,
-      77.72
+      77.18
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 68",
-     "value": 68.0
+     "label": "strike 67",
+     "value": 67.0
     }
    ]
   },
@@ -777,11 +777,11 @@
     {
      "expiry": "2027-01-22",
      "dte": 29,
-     "strike": 68.0,
-     "bid": 0.47,
-     "ask": 0.54,
-     "iv": 0.41602146484374997,
-     "mid": 0.505
+     "strike": 67.0,
+     "bid": 0.38,
+     "ask": 0.48,
+     "iv": 0.4335994140625,
+     "mid": 0.43
     }
    ],
    "note": null,
@@ -795,8 +795,8 @@
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-25T00:21:13+00:00",
+ "generated_at": "2026-12-25T01:54:23+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.8
+ "runtime_s": 1.0
 }
