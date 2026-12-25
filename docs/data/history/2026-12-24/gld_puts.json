@@ -1,6 +1,6 @@
 {
  "data_as_of": "2026-12-24",
- "provisional": true,
+ "provisional": false,
  "verdict": {
   "level": "no",
   "text": "NO TRADE - DXY 20-day change +2.3% (limit +1.0%)"
@@ -648,7 +648,7 @@
      "strike": 308.0,
      "bid": 1.51,
      "ask": 1.61,
-     "iv": 0.24646749633789064,
+     "iv": 0.25061784545898436,
      "mid": 1.56
     }
    ],
@@ -657,15 +657,14 @@
   }
  ],
  "notes": [
-  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-24T20:01:54+00:00",
+ "generated_at": "2026-12-25T00:21:14+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.3
+ "runtime_s": 0.4
 }

@@ -1,6 +1,6 @@
 {
  "data_as_of": "2026-12-24",
- "provisional": true,
+ "provisional": false,
  "verdict": {
   "level": "no",
   "text": "NO TRADE - DXY new 50-day high 6 bar(s) ago"
@@ -780,7 +780,7 @@
      "strike": 68.0,
      "bid": 0.47,
      "ask": 0.54,
-     "iv": 0.40918559570312496,
+     "iv": 0.41602146484374997,
      "mid": 0.505
     }
    ],
@@ -789,15 +789,14 @@
   }
  ],
  "notes": [
-  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-24T20:01:53+00:00",
+ "generated_at": "2026-12-25T00:21:13+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.5
+ "runtime_s": 0.8
 }
