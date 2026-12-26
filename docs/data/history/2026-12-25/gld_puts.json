@@ -648,7 +648,7 @@
      "strike": 308.0,
      "bid": 1.51,
      "ask": 1.61,
-     "iv": 0.25061784545898436,
+     "iv": 0.2550733673095704,
      "mid": 1.56
     }
    ],
@@ -663,8 +663,8 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-25T19:56:34+00:00",
+ "generated_at": "2026-12-26T00:12:27+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.2
+ "runtime_s": 0.3
 }
