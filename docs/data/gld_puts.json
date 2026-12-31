@@ -1,5 +1,5 @@
 {
- "data_as_of": "2026-12-30",
+ "data_as_of": "2026-12-29",
  "provisional": false,
  "verdict": {
   "level": "no",
@@ -14,37 +14,37 @@
   },
   {
    "label": "DXY",
-   "value": 106.96499633789062,
+   "value": 106.96399688720703,
    "fmt": "num2",
    "hint": "as of 2026-12-30"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.021438073825611026,
+   "value": 0.02142852979704002,
    "fmt": "pct1",
    "hint": null
   },
   {
    "label": "Price",
-   "value": 322.2300109863281,
+   "value": 324.239990234375,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.24698840961166993,
+   "value": 0.24662934818075452,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 299.80889180477726,
+   "value": 301.711812686218,
    "fmt": "num2",
-   "hint": "7.0% below price"
+   "hint": "6.9% below price"
   },
   {
    "label": "Listed strike",
-   "value": 295.0,
+   "value": 300.0,
    "fmt": "num2",
    "hint": null
   },
@@ -56,21 +56,22 @@
   },
   {
    "label": "Collateral",
-   "value": 29500.0,
+   "value": 30000.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
   },
   {
    "label": "Premium (mid)",
-   "value": 1.6,
+   "value": 2.215,
    "fmt": "num2",
-   "hint": "0.54% yield, 6.6% p.a."
+   "hint": "0.74% yield, 9.0% p.a."
   }
  ],
  "charts": [
   {
    "title": "GLD (raw close, 6 months)",
    "x": [
+    "2026-07-01",
     "2026-07-02",
     "2026-07-06",
     "2026-07-07",
@@ -195,13 +196,13 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
+    "2026-12-29"
    ],
    "series": [
     {
      "name": "GLD",
      "values": [
+      370.6,
       378.13,
       382.13,
       377.49,
@@ -326,16 +327,15 @@
       331.31,
       332.44,
       329.02,
-      324.24,
-      322.23
+      324.24
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 295",
-     "value": 295.0
+     "label": "strike 300",
+     "value": 300.0
     }
    ]
   },
@@ -598,7 +598,7 @@
       106.06,
       106.4,
       106.81,
-      106.965
+      106.964
      ],
      "dashed": false
     }
@@ -645,11 +645,11 @@
     {
      "expiry": "2027-01-29",
      "dte": 30,
-     "strike": 295.0,
-     "bid": 1.55,
-     "ask": 1.65,
-     "iv": 0.27295648925781246,
-     "mid": 1.6
+     "strike": 300.0,
+     "bid": 2.15,
+     "ask": 2.28,
+     "iv": 0.26856200195312496,
+     "mid": 2.215
     }
    ],
    "note": null,
@@ -663,8 +663,8 @@
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-30T23:05:16+00:00",
+ "generated_at": "2026-12-31T01:45:34+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.5
+ "runtime_s": 0.6
 }
