@@ -1,6 +1,6 @@
 {
- "data_as_of": "2026-12-31",
- "provisional": true,
+ "data_as_of": "2026-12-30",
+ "provisional": false,
  "verdict": {
   "level": "no",
   "text": "NO TRADE - DXY 20-day change +2.5% (limit +1.0%)"
@@ -14,37 +14,37 @@
   },
   {
    "label": "DXY",
-   "value": 107.46199798583984,
+   "value": 107.4469985961914,
    "fmt": "num2",
    "hint": "as of 2026-12-31"
   },
   {
    "label": "DXY 20d change",
-   "value": 0.02500955493644552,
+   "value": 0.024866485591039433,
    "fmt": "pct1",
    "hint": null
   },
   {
    "label": "Price",
-   "value": 326.8299865722656,
+   "value": 322.2300109863281,
    "fmt": "num2",
    "hint": null
   },
   {
    "label": "RV20",
-   "value": 0.246813184603881,
+   "value": 0.24698840961166993,
    "fmt": "pct0",
    "hint": "20-day realised vol, annualised"
   },
   {
    "label": "1\u03c3 strike",
-   "value": 304.1049296744018,
+   "value": 299.80889180477726,
    "fmt": "num2",
    "hint": "7.0% below price"
   },
   {
    "label": "Listed strike",
-   "value": 304.0,
+   "value": 295.0,
    "fmt": "num2",
    "hint": null
   },
@@ -56,21 +56,22 @@
   },
   {
    "label": "Collateral",
-   "value": 30400.0,
+   "value": 29500.0,
    "fmt": "num0",
    "hint": "USD per contract, cash-secured"
   },
   {
    "label": "Premium (mid)",
-   "value": 2.315,
+   "value": 1.2650000000000001,
    "fmt": "num2",
-   "hint": "0.76% yield, 9.6% p.a."
+   "hint": "0.43% yield, 5.4% p.a."
   }
  ],
  "charts": [
   {
    "title": "GLD (raw close, 6 months)",
    "x": [
+    "2026-07-02",
     "2026-07-06",
     "2026-07-07",
     "2026-07-08",
@@ -195,13 +196,13 @@
     "2026-12-24",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-30"
    ],
    "series": [
     {
      "name": "GLD",
      "values": [
+      378.13,
       382.13,
       377.49,
       374.45,
@@ -326,16 +327,15 @@
       332.44,
       329.02,
       324.24,
-      322.23,
-      326.83
+      322.23
      ],
      "dashed": false
     }
    ],
    "refs": [
     {
-     "label": "strike 304",
-     "value": 304.0
+     "label": "strike 295",
+     "value": 295.0
     }
    ]
   },
@@ -598,7 +598,7 @@
       106.4,
       106.81,
       107.0,
-      107.462
+      107.447
      ],
      "dashed": false
     }
@@ -645,11 +645,11 @@
     {
      "expiry": "2027-01-29",
      "dte": 29,
-     "strike": 304.0,
-     "bid": 2.25,
-     "ask": 2.38,
-     "iv": 0.27368890380859373,
-     "mid": 2.315
+     "strike": 295.0,
+     "bid": 1.21,
+     "ask": 1.32,
+     "iv": 0.29321995849609367,
+     "mid": 1.2650000000000001
     }
    ],
    "note": null,
@@ -657,15 +657,14 @@
   }
  ],
  "notes": [
-  "Provisional: intraday price, the US session has not closed yet.",
   "4. Breach plan: decide roll / close / hold BEFORE entry.",
   "Rules were backtested on UUP; on DXY the +1% ROC limit is slightly stricter."
  ],
  "id": "gld_puts",
  "title": "GLD - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2026-12-31T20:57:20+00:00",
+ "generated_at": "2027-01-01T01:56:32+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.6
+ "runtime_s": 0.3
 }
