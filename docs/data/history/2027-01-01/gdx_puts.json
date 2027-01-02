@@ -780,7 +780,7 @@
      "strike": 67.0,
      "bid": 0.66,
      "ask": 0.8,
-     "iv": 0.4292049267578125,
+     "iv": 0.436529072265625,
      "mid": 0.73
     }
    ],
@@ -795,8 +795,8 @@
  "id": "gdx_puts",
  "title": "GDX - dollar-filtered puts",
  "group": "Gold",
- "generated_at": "2027-01-01T21:22:53+00:00",
+ "generated_at": "2027-01-02T02:15:21+00:00",
  "error": null,
  "stale": false,
- "runtime_s": 0.9
+ "runtime_s": 0.6
 }
